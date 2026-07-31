@@ -135,25 +135,6 @@ A Retrieval-Augmented Generation (RAG) chatbot capable of answering university-r
 
 ---
 
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=github-compact"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=algolia&row=1&column=7"/>
-
-</p>
-
----
 
 # 🌍 Connect with Me
 
@@ -164,6 +145,7 @@ A Retrieval-Augmented Generation (RAG) chatbot capable of answering university-r
 nithyanandeepee040@gmail.com
 
 💼 **LinkedIn**
+
 https://www.linkedin.com/in/nithyanandeep/
 
 💻 **GitHub**
