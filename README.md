@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Nithya Nandeep Kumar</h1>
-<h3 align="center">🚀 Data Analyst | Data Science Graduate | AI Enthusiast</h3>
+<h3 align="center">🚀 Data Analyst | BI Developer | Data Science Graduate</h3>
 
 <p align="center">
 <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Data+Analyst;Machine+Learning+Enthusiast;Generative+AI+Developer;Python+%7C+SQL+%7C+Power+BI;Always+Learning+New+Things!" />
@@ -11,7 +11,7 @@
 
 🎓 B.Tech Graduate in **Computer Science & Engineering (Data Science)**
 
-📊 Passionate about **Data Analytics, Data Science, Machine Learning, Artificial Intelligence, and Generative AI**
+📊 Passionate about **Data Analytics, BI Developer, Data Science, Machine Learning, Artificial Intelligence, and Generative AI**
 
 💡 I enjoy solving real-world business problems using data-driven solutions.
 
@@ -67,6 +67,25 @@ To build intelligent, scalable, and impactful AI-powered applications that help 
 ---
 
 # 📌 Featured Projects
+
+## 📺 Sales Forecasting & Business Intelligent System
+
+Cleaned and Analyzed 100k Transaction Records to Support Business Making
+
+### Features
+✔ Data Cleaning
+
+✔ Data Validation
+
+✔ Data Organizing
+
+✔ Data Cleaning
+
+✔ Data Analyzing
+
+✔ Data Visualization
+
+✔ Business Insights
 
 ## 📺 Netflix Data Analysis
 
